@@ -26,3 +26,4 @@ Edit the hosts file to include IP/FQDN of the server you want the project to run
 1. A frontend is required, possible hybrid app using Ionic.
 2. Slack integration
 3. Shell callable commands (docopt can be used for this).
+4. Intelligent analytics for smoking habits.
